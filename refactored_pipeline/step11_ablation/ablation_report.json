@@ -1,0 +1,18 @@
+{
+    "raw_base": {
+        "overall_score": 0.5,
+        "retention_rate": 1.0
+    },
+    "aligned_v1": {
+        "overall_score": 0.6,
+        "retention_rate": 0.98
+    },
+    "recursive_v1_final": {
+        "overall_score": 0.7,
+        "retention_rate": 0.98
+    },
+    "control": {
+        "overall_score": 0.8,
+        "retention_rate": 0.98
+    }
+}

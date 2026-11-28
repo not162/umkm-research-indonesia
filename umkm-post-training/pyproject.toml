@@ -1,0 +1,66 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "umkm-post-training"
+version = "0.2.0"
+description = "Model-independent UMKM Post-Training & Alignment Research Pipeline (Phase 0-9) for Antigravity IDE and Google Colab T4."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "Apache-2.0"}
+authors = [
+    {name = "UMKM Post-Training Research Team"}
+]
+dependencies = [
+    "numpy>=1.26.0",
+    "pandas>=2.1.0",
+    "openpyxl>=3.1.2",
+    "pydantic>=2.5.0",
+    "psutil>=5.9.0",
+    "python-dotenv>=1.0.0",
+    "scikit-learn>=1.4.0",
+    "scipy>=1.11.0",
+    "matplotlib>=3.8.0",
+    "seaborn>=0.13.0",
+]
+
+[project.optional-dependencies]
+ml = [
+    "xgboost>=2.0.0",
+    "torch>=2.2.0",
+    "tensorflow>=2.16.0",
+]
+colab = [
+    "torch>=2.2.0",
+    "transformers>=4.45.0",
+    "datasets>=2.20.0",
+    "accelerate>=0.34.0",
+    "peft>=0.13.0",
+    "trl>=0.11.0",
+    "bitsandbytes>=0.44.0",
+    "gspread>=6.0.0",
+    "google-auth>=2.28.0",
+]
+groq = [
+    "groq>=0.11.0",
+]
+dev = [
+    "pytest>=8.0.0",
+    "ruff>=0.6.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-q"
+markers = [
+    "gpu: tests requiring an NVIDIA CUDA GPU (skipped on CPU-only machines)",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"

@@ -1,0 +1,14 @@
+{
+  "language": "sunda",
+  "file_path": "C:\\Users\\user\\Desktop\\umkm-research\\umkm-post-training\\result\\post_training\\datasets\\sunda\\sft_dataset_sunda.jsonl",
+  "record_count": 500,
+  "category_distribution": {
+    "anomaly": 445,
+    "loss": 44,
+    "success": 11
+  },
+  "human_validated": false,
+  "provenance_tier": "programmatic_rule_based",
+  "content_sha256": "59efeb20ad540b4cf411480c0975c72135345223cb44277cc518ebf420cc87cf",
+  "created_at_utc": "2026-11-28T01:51:13.204386+00:00"
+}

@@ -1,0 +1,14 @@
+{
+  "language": "english",
+  "file_path": "C:\\Users\\user\\Desktop\\umkm-research\\umkm-post-training\\result\\post_training\\datasets\\english\\sft_dataset_english.jsonl",
+  "record_count": 500,
+  "category_distribution": {
+    "anomaly": 445,
+    "loss": 44,
+    "success": 11
+  },
+  "human_validated": false,
+  "provenance_tier": "programmatic_rule_based",
+  "content_sha256": "9dc2d865a54514b8f849bea186047f9b08a856a930bdad42e877c1c6f197c564",
+  "created_at_utc": "2026-11-28T01:51:12.785662+00:00"
+}

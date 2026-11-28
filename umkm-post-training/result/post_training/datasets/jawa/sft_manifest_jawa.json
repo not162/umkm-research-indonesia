@@ -1,0 +1,14 @@
+{
+  "language": "jawa",
+  "file_path": "C:\\Users\\user\\Desktop\\umkm-research\\umkm-post-training\\result\\post_training\\datasets\\jawa\\sft_dataset_jawa.jsonl",
+  "record_count": 500,
+  "category_distribution": {
+    "anomaly": 445,
+    "loss": 44,
+    "success": 11
+  },
+  "human_validated": false,
+  "provenance_tier": "programmatic_rule_based",
+  "content_sha256": "97b3f05668e90165715f746a7be0cb58133c470a9d6e35da2577ca7554124cd0",
+  "created_at_utc": "2026-11-28T01:51:13.738204+00:00"
+}

@@ -1,0 +1,619 @@
+{
+  "fusion_summary": {
+    "source_row_counts": {
+      "primary_umkm": 13564,
+      "pondok_gede_sales": 7233,
+      "promosi_sales": 2029,
+      "success_survey": 250
+    },
+    "fused_row_count": 13564,
+    "fused_feature_count": 27,
+    "channel_priors_rows": 10,
+    "matched_marketplaces": [
+      "shopee",
+      "tokopedia"
+    ],
+    "survey_baseline_success_rate": 0.248
+  },
+  "entropy_profile": [
+    {
+      "feature": "jenis_usaha",
+      "kind": "categorical",
+      "shannon_entropy_bits": 2.0621,
+      "normalized_entropy": 0.7345,
+      "mutual_information_bits": 0.0004
+    },
+    {
+      "feature": "marketplace",
+      "kind": "categorical",
+      "shannon_entropy_bits": 2.3217,
+      "normalized_entropy": 0.9999,
+      "mutual_information_bits": 0.0001
+    },
+    {
+      "feature": "status_legalitas",
+      "kind": "categorical",
+      "shannon_entropy_bits": 0.9995,
+      "normalized_entropy": 0.9995,
+      "mutual_information_bits": 0.0
+    },
+    {
+      "feature": "omset",
+      "kind": "numeric_binned",
+      "shannon_entropy_bits": 3.9986,
+      "normalized_entropy": 0.9997,
+      "mutual_information_bits": 0.2941
+    },
+    {
+      "feature": "aset",
+      "kind": "numeric_binned",
+      "shannon_entropy_bits": 3.9734,
+      "normalized_entropy": 0.9934,
+      "mutual_information_bits": 0.0299
+    },
+    {
+      "feature": "biaya_karyawan",
+      "kind": "numeric_binned",
+      "shannon_entropy_bits": 3.7449,
+      "normalized_entropy": 0.9362,
+      "mutual_information_bits": 0.0003
+    },
+    {
+      "feature": "jumlah_pelanggan",
+      "kind": "numeric_binned",
+      "shannon_entropy_bits": 3.9994,
+      "normalized_entropy": 0.9998,
+      "mutual_information_bits": 0.0007
+    }
+  ],
+  "noise_entropy_curve": [
+    {
+      "noise_level": 0.0,
+      "omset_entropy_bits": 3.9986,
+      "omset_entropy_delta": 0.0,
+      "omset_kl_divergence": 0.0,
+      "marketplace_entropy_bits": 2.3217,
+      "marketplace_entropy_delta": 0.0
+    },
+    {
+      "noise_level": 0.05,
+      "omset_entropy_bits": 3.9509,
+      "omset_entropy_delta": -0.0477,
+      "omset_kl_divergence": 0.001,
+      "marketplace_entropy_bits": 2.3216,
+      "marketplace_entropy_delta": -0.0
+    },
+    {
+      "noise_level": 0.1,
+      "omset_entropy_bits": 3.8505,
+      "omset_entropy_delta": -0.1481,
+      "omset_kl_divergence": 0.0097,
+      "marketplace_entropy_bits": 2.3217,
+      "marketplace_entropy_delta": -0.0
+    },
+    {
+      "noise_level": 0.2,
+      "omset_entropy_bits": 3.6981,
+      "omset_entropy_delta": -0.3005,
+      "omset_kl_divergence": 0.0483,
+      "marketplace_entropy_bits": 2.3216,
+      "marketplace_entropy_delta": -0.0
+    },
+    {
+      "noise_level": 0.3,
+      "omset_entropy_bits": 3.5765,
+      "omset_entropy_delta": -0.4221,
+      "omset_kl_divergence": 0.0614,
+      "marketplace_entropy_bits": 2.3216,
+      "marketplace_entropy_delta": -0.0
+    }
+  ],
+  "optimization": {
+    "slsqp": {
+      "method": "SLSQP",
+      "sectors": [
+        "Perdagangan",
+        "Jasa",
+        "Pendidikan",
+        "Kesehatan",
+        "Perusahaan",
+        "Makanan & Minuman",
+        "Fashion"
+      ],
+      "optimal_weights": {
+        "Perdagangan": 0.1887,
+        "Jasa": 0.1923,
+        "Pendidikan": 0.1616,
+        "Kesehatan": 0.1715,
+        "Perusahaan": 0.1622,
+        "Makanan & Minuman": 0.1236,
+        "Fashion": 0.0
+      },
+      "expected_portfolio_roi": 3.2043,
+      "portfolio_risk": 0.8216,
+      "objective_value": -2.86678,
+      "iterations": 8,
+      "converged": true,
+      "history": [
+        -2.797327,
+        -2.797327,
+        -2.797327,
+        -2.797327,
+        -2.797327,
+        -2.797327,
+        -2.797327,
+        -2.797327,
+        -2.811493,
+        -2.84178,
+        -2.84178,
+        -2.84178,
+        -2.84178,
+        -2.84178,
+        -2.84178,
+        -2.84178,
+        -2.84178,
+        -2.857876,
+        -2.857876,
+        -2.857876,
+        -2.857876,
+        -2.857876,
+        -2.857876,
+        -2.857876,
+        -2.857876,
+        -2.864865,
+        -2.864865,
+        -2.864865,
+        -2.864865,
+        -2.864865,
+        -2.864865,
+        -2.864865,
+        -2.864865,
+        -2.861178,
+        -2.866401,
+        -2.866401,
+        -2.866401,
+        -2.866401,
+        -2.866401,
+        -2.866401,
+        -2.866401,
+        -2.866401,
+        -2.866747,
+        -2.866747,
+        -2.866747,
+        -2.866747,
+        -2.866747,
+        -2.866747,
+        -2.866747,
+        -2.866747,
+        -2.86666,
+        -2.866771,
+        -2.866771,
+        -2.866771,
+        -2.866771,
+        -2.866771,
+        -2.866771,
+        -2.866771,
+        -2.866771,
+        -2.866779,
+        -2.866779,
+        -2.866779,
+        -2.866779,
+        -2.866779,
+        -2.866779,
+        -2.866779,
+        -2.866779,
+        -2.86678
+      ]
+    },
+    "pgd": {
+      "method": "ProjectedGradientDescent",
+      "sectors": [
+        "Perdagangan",
+        "Jasa",
+        "Pendidikan",
+        "Kesehatan",
+        "Perusahaan",
+        "Makanan & Minuman",
+        "Fashion"
+      ],
+      "optimal_weights": {
+        "Perdagangan": 0.1889,
+        "Jasa": 0.1921,
+        "Pendidikan": 0.1615,
+        "Kesehatan": 0.1716,
+        "Perusahaan": 0.1623,
+        "Makanan & Minuman": 0.1237,
+        "Fashion": 0.0
+      },
+      "expected_portfolio_roi": 3.2043,
+      "portfolio_risk": 0.8216,
+      "objective_value": -2.86678,
+      "iterations": 54,
+      "converged": true,
+      "history": [
+        -2.797327,
+        -2.82428,
+        -2.840863,
+        -2.851068,
+        -2.85735,
+        -2.861219,
+        -2.863602,
+        -2.86507,
+        -2.865975,
+        -2.866533,
+        -2.866718,
+        -2.866742,
+        -2.866757,
+        -2.866765,
+        -2.866771,
+        -2.866774,
+        -2.866776,
+        -2.866778,
+        -2.866778,
+        -2.866779,
+        -2.866779,
+        -2.866779,
+        -2.86678,
+        -2.86678,
+        -2.86678,
+        -2.86678,
+        -2.86678,
+        -2.86678,
+        -2.86678,
+        -2.86678,
+        -2.86678,
+        -2.86678,
+        -2.86678,
+        -2.86678,
+        -2.86678,
+        -2.86678,
+        -2.86678,
+        -2.86678,
+        -2.86678,
+        -2.86678,
+        -2.86678,
+        -2.86678,
+        -2.86678,
+        -2.86678,
+        -2.86678,
+        -2.86678,
+        -2.86678,
+        -2.86678,
+        -2.86678,
+        -2.86678,
+        -2.86678,
+        -2.86678,
+        -2.86678,
+        -2.86678
+      ]
+    }
+  },
+  "graph_search": {
+    "node_count": 17,
+    "edge_count": 56,
+    "searches": [
+      {
+        "algorithm": "BFS",
+        "start_node": "UMKM_Start",
+        "goal_node": "outcome:High_Success",
+        "found": true,
+        "path": [
+          "UMKM_Start",
+          "sector:Fashion",
+          "channel:Bukalapak",
+          "legal:Belum Terdaftar",
+          "outcome:High_Success"
+        ],
+        "total_cost": 1.1078,
+        "nodes_expanded": 16
+      },
+      {
+        "algorithm": "DFS",
+        "start_node": "UMKM_Start",
+        "goal_node": "outcome:High_Success",
+        "found": true,
+        "path": [
+          "UMKM_Start",
+          "sector:Fashion",
+          "channel:Bukalapak",
+          "legal:Belum Terdaftar",
+          "outcome:High_Success"
+        ],
+        "total_cost": 1.1078,
+        "nodes_expanded": 5
+      },
+      {
+        "algorithm": "Dijkstra",
+        "start_node": "UMKM_Start",
+        "goal_node": "outcome:High_Success",
+        "found": true,
+        "path": [
+          "UMKM_Start",
+          "sector:Perusahaan",
+          "channel:Shopee",
+          "legal:Belum Terdaftar",
+          "outcome:High_Success"
+        ],
+        "total_cost": 0.7634,
+        "nodes_expanded": 16
+      },
+      {
+        "algorithm": "A*",
+        "start_node": "UMKM_Start",
+        "goal_node": "outcome:High_Success",
+        "found": true,
+        "path": [
+          "UMKM_Start",
+          "sector:Perusahaan",
+          "channel:Shopee",
+          "legal:Belum Terdaftar",
+          "outcome:High_Success"
+        ],
+        "total_cost": 0.7634,
+        "nodes_expanded": 16
+      }
+    ]
+  },
+  "ml_dl_benchmark": {
+    "dataset_sizes": {
+      "train": 10624,
+      "val": 1326,
+      "test": 1331,
+      "positive_rate_test": 0.8896,
+      "feature_dim_after_encoding": 39
+    },
+    "models": {
+      "DummyMajority": {
+        "accuracy": 0.8896,
+        "f1": 0.9416,
+        "f1_ci_95": [
+          0.9322,
+          0.9505
+        ],
+        "roc_auc": 0.5,
+        "pr_auc": 0.8896,
+        "confusion_matrix": [
+          [
+            0,
+            147
+          ],
+          [
+            0,
+            1184
+          ]
+        ],
+        "train_seconds": 0.001
+      },
+      "LogisticRegression": {
+        "accuracy": 0.976,
+        "f1": 0.9863,
+        "f1_ci_95": [
+          0.9815,
+          0.9913
+        ],
+        "roc_auc": 0.9998,
+        "pr_auc": 1.0,
+        "confusion_matrix": [
+          [
+            147,
+            0
+          ],
+          [
+            32,
+            1152
+          ]
+        ],
+        "train_seconds": 0.132
+      },
+      "RandomForest": {
+        "accuracy": 0.9992,
+        "f1": 0.9996,
+        "f1_ci_95": [
+          0.9987,
+          1.0
+        ],
+        "roc_auc": 0.9999,
+        "pr_auc": 1.0,
+        "confusion_matrix": [
+          [
+            147,
+            0
+          ],
+          [
+            1,
+            1183
+          ]
+        ],
+        "train_seconds": 0.833
+      },
+      "XGBoost": {
+        "accuracy": 0.9992,
+        "f1": 0.9996,
+        "f1_ci_95": [
+          0.9987,
+          1.0
+        ],
+        "roc_auc": 1.0,
+        "pr_auc": 1.0,
+        "confusion_matrix": [
+          [
+            147,
+            0
+          ],
+          [
+            1,
+            1183
+          ]
+        ],
+        "train_seconds": 0.353
+      },
+      "PyTorch_MLP": {
+        "accuracy": 0.9421,
+        "f1": 0.9664,
+        "f1_ci_95": [
+          0.9587,
+          0.9743
+        ],
+        "roc_auc": 0.9961,
+        "pr_auc": 0.9995,
+        "confusion_matrix": [
+          [
+            146,
+            1
+          ],
+          [
+            76,
+            1108
+          ]
+        ],
+        "train_seconds": 13.967
+      }
+    },
+    "blocked_models": {
+      "TensorFlow_MLP": "Found conflicting TensorFlow installations in this environment: tensorflow 2.20.0, tf-nightly 2.22.0.dev20260916. These distributions install into the same directory, so mixing versions leaves shared libraries from different releases on disk and the native TensorFlow runtime will fail to load. Uninstall all of them and reinstall exactly one. Note that some packages (for example tf-keras) depend on `tensorflow`, which can pull it in alongside a `tensorflow-cpu` that you installed directly."
+    },
+    "best_model_by_f1": "RandomForest",
+    "dl_training_histories": {
+      "PyTorch_MLP": {
+        "train_loss": [
+          0.094,
+          0.0449,
+          0.0357,
+          0.0321,
+          0.0293,
+          0.0265,
+          0.0273,
+          0.027,
+          0.0245,
+          0.0252,
+          0.0235,
+          0.0227
+        ],
+        "val_loss": [
+          0.0506,
+          0.031,
+          0.0245,
+          0.0217,
+          0.0218,
+          0.0193,
+          0.0179,
+          0.0209,
+          0.0158,
+          0.0193,
+          0.0174,
+          0.0155
+        ]
+      }
+    },
+    "noise_robustness": {
+      "LogisticRegression": [
+        {
+          "noise_level": 0.0,
+          "f1": 0.9863,
+          "accuracy": 0.976
+        },
+        {
+          "noise_level": 0.05,
+          "f1": 0.9841,
+          "accuracy": 0.9722
+        },
+        {
+          "noise_level": 0.1,
+          "f1": 0.9837,
+          "accuracy": 0.9715
+        },
+        {
+          "noise_level": 0.2,
+          "f1": 0.9782,
+          "accuracy": 0.9617
+        },
+        {
+          "noise_level": 0.3,
+          "f1": 0.9678,
+          "accuracy": 0.9437
+        }
+      ],
+      "RandomForest": [
+        {
+          "noise_level": 0.0,
+          "f1": 0.9996,
+          "accuracy": 0.9992
+        },
+        {
+          "noise_level": 0.05,
+          "f1": 0.9949,
+          "accuracy": 0.991
+        },
+        {
+          "noise_level": 0.1,
+          "f1": 0.9877,
+          "accuracy": 0.9782
+        },
+        {
+          "noise_level": 0.2,
+          "f1": 0.9779,
+          "accuracy": 0.9609
+        },
+        {
+          "noise_level": 0.3,
+          "f1": 0.9715,
+          "accuracy": 0.9497
+        }
+      ],
+      "XGBoost": [
+        {
+          "noise_level": 0.0,
+          "f1": 0.9996,
+          "accuracy": 0.9992
+        },
+        {
+          "noise_level": 0.05,
+          "f1": 0.9949,
+          "accuracy": 0.991
+        },
+        {
+          "noise_level": 0.1,
+          "f1": 0.9881,
+          "accuracy": 0.979
+        },
+        {
+          "noise_level": 0.2,
+          "f1": 0.9775,
+          "accuracy": 0.9602
+        },
+        {
+          "noise_level": 0.3,
+          "f1": 0.9716,
+          "accuracy": 0.9497
+        }
+      ],
+      "PyTorch_MLP": [
+        {
+          "noise_level": 0.0,
+          "f1": 0.9664,
+          "accuracy": 0.9421
+        },
+        {
+          "noise_level": 0.05,
+          "f1": 0.9678,
+          "accuracy": 0.9444
+        },
+        {
+          "noise_level": 0.1,
+          "f1": 0.9683,
+          "accuracy": 0.9452
+        },
+        {
+          "noise_level": 0.2,
+          "f1": 0.9675,
+          "accuracy": 0.9437
+        },
+        {
+          "noise_level": 0.3,
+          "f1": 0.9658,
+          "accuracy": 0.9406
+        }
+      ]
+    }
+  }
+}

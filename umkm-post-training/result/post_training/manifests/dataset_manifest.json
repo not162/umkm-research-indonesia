@@ -1,0 +1,584 @@
+{
+  "manifest_version": "2.0.0",
+  "generated_at_utc": "2026-11-28T01:50:46.848508+00:00",
+  "data_root": "C:\\Users\\user\\Desktop\\umkm-research",
+  "discovered_file_count": 54,
+  "discovered_files": [
+    {
+      "source_id": "dataset_penjualan_promosi_umkm_xlsx",
+      "relative_path": "dataset_penjualan_promosi_umkm.xlsx",
+      "absolute_path": "C:\\Users\\user\\Desktop\\umkm-research\\dataset_penjualan_promosi_umkm.xlsx",
+      "extension": ".xlsx",
+      "size_bytes": 237130,
+      "category": "supporting_tabular"
+    },
+    {
+      "source_id": "dataset_penjualan_umkm_pondok_gede_2024_2025_xlsx",
+      "relative_path": "dataset_penjualan_umkm_pondok_gede_2024_2025.xlsx",
+      "absolute_path": "C:\\Users\\user\\Desktop\\umkm-research\\dataset_penjualan_umkm_pondok_gede_2024_2025.xlsx",
+      "extension": ".xlsx",
+      "size_bytes": 447412,
+      "category": "supporting_tabular"
+    },
+    {
+      "source_id": "dataset_umkm_xlsx",
+      "relative_path": "dataset_umkm.xlsx",
+      "absolute_path": "C:\\Users\\user\\Desktop\\umkm-research\\dataset_umkm.xlsx",
+      "extension": ".xlsx",
+      "size_bytes": 1133247,
+      "category": "primary_umkm"
+    },
+    {
+      "source_id": "hasil_result__cleaned_umkm_dataset_csv",
+      "relative_path": "hasil_result/cleaned_umkm_dataset.csv",
+      "absolute_path": "C:\\Users\\user\\Desktop\\umkm-research\\hasil_result\\cleaned_umkm_dataset.csv",
+      "extension": ".csv",
+      "size_bytes": 1659630,
+      "category": "primary_umkm"
+    },
+    {
+      "source_id": "hasil_result__data_quality_metrics_json",
+      "relative_path": "hasil_result/data_quality_metrics.json",
+      "absolute_path": "C:\\Users\\user\\Desktop\\umkm-research\\hasil_result\\data_quality_metrics.json",
+      "extension": ".json",
+      "size_bytes": 198,
+      "category": "research_data"
+    },
+    {
+      "source_id": "hasil_result__env_specs_json",
+      "relative_path": "hasil_result/env_specs.json",
+      "absolute_path": "C:\\Users\\user\\Desktop\\umkm-research\\hasil_result\\env_specs.json",
+      "extension": ".json",
+      "size_bytes": 399,
+      "category": "research_data"
+    },
+    {
+      "source_id": "post_train_umkm_v2_ipynb",
+      "relative_path": "post_train_umkm_v2.ipynb",
+      "absolute_path": "C:\\Users\\user\\Desktop\\umkm-research\\post_train_umkm_v2.ipynb",
+      "extension": ".ipynb",
+      "size_bytes": 148396,
+      "category": "other"
+    },
+    {
+      "source_id": "refactored_pipeline__logs__capability_tradeoff_json",
+      "relative_path": "refactored_pipeline/logs/capability_tradeoff.json",
+      "absolute_path": "C:\\Users\\user\\Desktop\\umkm-research\\refactored_pipeline\\logs\\capability_tradeoff.json",
+      "extension": ".json",
+      "size_bytes": 120,
+      "category": "legacy_artifact"
+    },
+    {
+      "source_id": "refactored_pipeline__logs__generalization_json",
+      "relative_path": "refactored_pipeline/logs/generalization.json",
+      "absolute_path": "C:\\Users\\user\\Desktop\\umkm-research\\refactored_pipeline\\logs\\generalization.json",
+      "extension": ".json",
+      "size_bytes": 68,
+      "category": "legacy_artifact"
+    },
+    {
+      "source_id": "refactored_pipeline__logs__human_agreement_json",
+      "relative_path": "refactored_pipeline/logs/human_agreement.json",
+      "absolute_path": "C:\\Users\\user\\Desktop\\umkm-research\\refactored_pipeline\\logs\\human_agreement.json",
+      "extension": ".json",
+      "size_bytes": 94,
+      "category": "legacy_artifact"
+    },
+    {
+      "source_id": "refactored_pipeline__logs__regression_analysis_json",
+      "relative_path": "refactored_pipeline/logs/regression_analysis.json",
+      "absolute_path": "C:\\Users\\user\\Desktop\\umkm-research\\refactored_pipeline\\logs\\regression_analysis.json",
+      "extension": ".json",
+      "size_bytes": 111,
+      "category": "legacy_artifact"
+    },
+    {
+      "source_id": "refactored_pipeline__logs__research_conjectures_json",
+      "relative_path": "refactored_pipeline/logs/research_conjectures.json",
+      "absolute_path": "C:\\Users\\user\\Desktop\\umkm-research\\refactored_pipeline\\logs\\research_conjectures.json",
+      "extension": ".json",
+      "size_bytes": 465,
+      "category": "legacy_artifact"
+    },
+    {
+      "source_id": "refactored_pipeline__logs__selective_improvements_json",
+      "relative_path": "refactored_pipeline/logs/selective_improvements.json",
+      "absolute_path": "C:\\Users\\user\\Desktop\\umkm-research\\refactored_pipeline\\logs\\selective_improvements.json",
+      "extension": ".json",
+      "size_bytes": 155,
+      "category": "legacy_artifact"
+    },
+    {
+      "source_id": "refactored_pipeline__logs__stability_analysis_json",
+      "relative_path": "refactored_pipeline/logs/stability_analysis.json",
+      "absolute_path": "C:\\Users\\user\\Desktop\\umkm-research\\refactored_pipeline\\logs\\stability_analysis.json",
+      "extension": ".json",
+      "size_bytes": 99,
+      "category": "legacy_artifact"
+    },
+    {
+      "source_id": "refactored_pipeline__pipeline_state_json",
+      "relative_path": "refactored_pipeline/pipeline_state.json",
+      "absolute_path": "C:\\Users\\user\\Desktop\\umkm-research\\refactored_pipeline\\pipeline_state.json",
+      "extension": ".json",
+      "size_bytes": 795,
+      "category": "legacy_artifact"
+    },
+    {
+      "source_id": "refactored_pipeline__step11_ablation__ablation_report_json",
+      "relative_path": "refactored_pipeline/step11_ablation/ablation_report.json",
+      "absolute_path": "C:\\Users\\user\\Desktop\\umkm-research\\refactored_pipeline\\step11_ablation\\ablation_report.json",
+      "extension": ".json",
+      "size_bytes": 356,
+      "category": "legacy_artifact"
+    },
+    {
+      "source_id": "refactored_pipeline__step15_final_report__evidence_summary_json",
+      "relative_path": "refactored_pipeline/step15_final_report/evidence_summary.json",
+      "absolute_path": "C:\\Users\\user\\Desktop\\umkm-research\\refactored_pipeline\\step15_final_report\\evidence_summary.json",
+      "extension": ".json",
+      "size_bytes": 324,
+      "category": "legacy_artifact"
+    },
+    {
+      "source_id": "refactored_pipeline__step15_final_report__final_pipeline_evidence_json",
+      "relative_path": "refactored_pipeline/step15_final_report/final_pipeline_evidence.json",
+      "absolute_path": "C:\\Users\\user\\Desktop\\umkm-research\\refactored_pipeline\\step15_final_report\\final_pipeline_evidence.json",
+      "extension": ".json",
+      "size_bytes": 398,
+      "category": "legacy_artifact"
+    },
+    {
+      "source_id": "refactored_pipeline__step1_human_alignment__aligned_data_json",
+      "relative_path": "refactored_pipeline/step1_human_alignment/aligned_data.json",
+      "absolute_path": "C:\\Users\\user\\Desktop\\umkm-research\\refactored_pipeline\\step1_human_alignment\\aligned_data.json",
+      "extension": ".json",
+      "size_bytes": 231848,
+      "category": "legacy_artifact"
+    },
+    {
+      "source_id": "refactored_pipeline__step1_human_alignment__human_data_schema_json",
+      "relative_path": "refactored_pipeline/step1_human_alignment/human_data_schema.json",
+      "absolute_path": "C:\\Users\\user\\Desktop\\umkm-research\\refactored_pipeline\\step1_human_alignment\\human_data_schema.json",
+      "extension": ".json",
+      "size_bytes": 1357,
+      "category": "legacy_artifact"
+    },
+    {
+      "source_id": "refactored_pipeline__step2_recursive_loop__iteration_v1_json",
+      "relative_path": "refactored_pipeline/step2_recursive_loop/iteration_v1.json",
+      "absolute_path": "C:\\Users\\user\\Desktop\\umkm-research\\refactored_pipeline\\step2_recursive_loop\\iteration_v1.json",
+      "extension": ".json",
+      "size_bytes": 174,
+      "category": "legacy_artifact"
+    },
+    {
+      "source_id": "refactored_pipeline__step4_baseline__baseline_metrics_json",
+      "relative_path": "refactored_pipeline/step4_baseline/baseline_metrics.json",
+      "absolute_path": "C:\\Users\\user\\Desktop\\umkm-research\\refactored_pipeline\\step4_baseline\\baseline_metrics.json",
+      "extension": ".json",
+      "size_bytes": 323,
+      "category": "legacy_artifact"
+    },
+    {
+      "source_id": "refactored_pipeline__step5_post_alignment__metrics_v1_json",
+      "relative_path": "refactored_pipeline/step5_post_alignment/metrics_v1.json",
+      "absolute_path": "C:\\Users\\user\\Desktop\\umkm-research\\refactored_pipeline\\step5_post_alignment\\metrics_v1.json",
+      "extension": ".json",
+      "size_bytes": 203,
+      "category": "legacy_artifact"
+    },
+    {
+      "source_id": "result__ablation_study_metrics_output_csv",
+      "relative_path": "result/ablation_study_metrics_output.csv",
+      "absolute_path": "C:\\Users\\user\\Desktop\\umkm-research\\result\\ablation_study_metrics_output.csv",
+      "extension": ".csv",
+      "size_bytes": 147,
+      "category": "legacy_artifact"
+    },
+    {
+      "source_id": "result__ablation_study_metrics_output_jsonl",
+      "relative_path": "result/ablation_study_metrics_output.jsonl",
+      "absolute_path": "C:\\Users\\user\\Desktop\\umkm-research\\result\\ablation_study_metrics_output.jsonl",
+      "extension": ".jsonl",
+      "size_bytes": 315,
+      "category": "legacy_artifact"
+    },
+    {
+      "source_id": "result__final_config_json",
+      "relative_path": "result/final_config.json",
+      "absolute_path": "C:\\Users\\user\\Desktop\\umkm-research\\result\\final_config.json",
+      "extension": ".json",
+      "size_bytes": 289,
+      "category": "legacy_artifact"
+    },
+    {
+      "source_id": "result__final_post_training_config_json",
+      "relative_path": "result/final_post_training_config.json",
+      "absolute_path": "C:\\Users\\user\\Desktop\\umkm-research\\result\\final_post_training_config.json",
+      "extension": ".json",
+      "size_bytes": 613,
+      "category": "legacy_artifact"
+    },
+    {
+      "source_id": "result__mid_training_final_report_output_csv",
+      "relative_path": "result/mid_training_final_report_output.csv",
+      "absolute_path": "C:\\Users\\user\\Desktop\\umkm-research\\result\\mid_training_final_report_output.csv",
+      "extension": ".csv",
+      "size_bytes": 44043,
+      "category": "legacy_artifact"
+    },
+    {
+      "source_id": "result__mid_training_final_report_output_jsonl",
+      "relative_path": "result/mid_training_final_report_output.jsonl",
+      "absolute_path": "C:\\Users\\user\\Desktop\\umkm-research\\result\\mid_training_final_report_output.jsonl",
+      "extension": ".jsonl",
+      "size_bytes": 116868,
+      "category": "legacy_artifact"
+    },
+    {
+      "source_id": "result__mid_training_indonesia_dataset_jsonl",
+      "relative_path": "result/mid_training_indonesia_dataset.jsonl",
+      "absolute_path": "C:\\Users\\user\\Desktop\\umkm-research\\result\\mid_training_indonesia_dataset.jsonl",
+      "extension": ".jsonl",
+      "size_bytes": 37455,
+      "category": "legacy_artifact"
+    },
+    {
+      "source_id": "result__mid_training_prediction_2027_2029_output_csv",
+      "relative_path": "result/mid_training_prediction_2027_2029_output.csv",
+      "absolute_path": "C:\\Users\\user\\Desktop\\umkm-research\\result\\mid_training_prediction_2027_2029_output.csv",
+      "extension": ".csv",
+      "size_bytes": 29625,
+      "category": "legacy_artifact"
+    },
+    {
+      "source_id": "result__mid_training_prediction_2027_2029_output_jsonl",
+      "relative_path": "result/mid_training_prediction_2027_2029_output.jsonl",
+      "absolute_path": "C:\\Users\\user\\Desktop\\umkm-research\\result\\mid_training_prediction_2027_2029_output.jsonl",
+      "extension": ".jsonl",
+      "size_bytes": 74007,
+      "category": "legacy_artifact"
+    },
+    {
+      "source_id": "result__post_training__anti_regression_report_json",
+      "relative_path": "result/post_training/anti_regression_report.json",
+      "absolute_path": "C:\\Users\\user\\Desktop\\umkm-research\\result\\post_training\\anti_regression_report.json",
+      "extension": ".json",
+      "size_bytes": 1170,
+      "category": "legacy_artifact"
+    },
+    {
+      "source_id": "result__post_training__baseline_metrics_json",
+      "relative_path": "result/post_training/baseline_metrics.json",
+      "absolute_path": "C:\\Users\\user\\Desktop\\umkm-research\\result\\post_training\\baseline_metrics.json",
+      "extension": ".json",
+      "size_bytes": 314,
+      "category": "legacy_artifact"
+    },
+    {
+      "source_id": "result__post_training__dataset_card_md",
+      "relative_path": "result/post_training/dataset_card.md",
+      "absolute_path": "C:\\Users\\user\\Desktop\\umkm-research\\result\\post_training\\dataset_card.md",
+      "extension": ".md",
+      "size_bytes": 1223,
+      "category": "legacy_artifact"
+    },
+    {
+      "source_id": "result__post_training__dpo_preference_pairs_jsonl",
+      "relative_path": "result/post_training/dpo_preference_pairs.jsonl",
+      "absolute_path": "C:\\Users\\user\\Desktop\\umkm-research\\result\\post_training\\dpo_preference_pairs.jsonl",
+      "extension": ".jsonl",
+      "size_bytes": 345742,
+      "category": "legacy_artifact"
+    },
+    {
+      "source_id": "result__post_training__final_post_training_config_json",
+      "relative_path": "result/post_training/final_post_training_config.json",
+      "absolute_path": "C:\\Users\\user\\Desktop\\umkm-research\\result\\post_training\\final_post_training_config.json",
+      "extension": ".json",
+      "size_bytes": 1640,
+      "category": "legacy_artifact"
+    },
+    {
+      "source_id": "result__post_training__model_card_md",
+      "relative_path": "result/post_training/model_card.md",
+      "absolute_path": "C:\\Users\\user\\Desktop\\umkm-research\\result\\post_training\\model_card.md",
+      "extension": ".md",
+      "size_bytes": 1373,
+      "category": "legacy_artifact"
+    },
+    {
+      "source_id": "result__post_training__research_report_md",
+      "relative_path": "result/post_training/research_report.md",
+      "absolute_path": "C:\\Users\\user\\Desktop\\umkm-research\\result\\post_training\\research_report.md",
+      "extension": ".md",
+      "size_bytes": 2212,
+      "category": "legacy_artifact"
+    },
+    {
+      "source_id": "result__post_training__sft_english__sft_dataset_english_jsonl",
+      "relative_path": "result/post_training/sft_english/sft_dataset_english.jsonl",
+      "absolute_path": "C:\\Users\\user\\Desktop\\umkm-research\\result\\post_training\\sft_english\\sft_dataset_english.jsonl",
+      "extension": ".jsonl",
+      "size_bytes": 230030,
+      "category": "legacy_artifact"
+    },
+    {
+      "source_id": "result__post_training__sft_indonesia__sft_dataset_indonesia_jsonl",
+      "relative_path": "result/post_training/sft_indonesia/sft_dataset_indonesia.jsonl",
+      "absolute_path": "C:\\Users\\user\\Desktop\\umkm-research\\result\\post_training\\sft_indonesia\\sft_dataset_indonesia.jsonl",
+      "extension": ".jsonl",
+      "size_bytes": 214152,
+      "category": "legacy_artifact"
+    },
+    {
+      "source_id": "result__post_training__sft_jawa__sft_dataset_jawa_jsonl",
+      "relative_path": "result/post_training/sft_jawa/sft_dataset_jawa.jsonl",
+      "absolute_path": "C:\\Users\\user\\Desktop\\umkm-research\\result\\post_training\\sft_jawa\\sft_dataset_jawa.jsonl",
+      "extension": ".jsonl",
+      "size_bytes": 200679,
+      "category": "legacy_artifact"
+    },
+    {
+      "source_id": "result__post_training__sft_sunda__sft_dataset_sunda_jsonl",
+      "relative_path": "result/post_training/sft_sunda/sft_dataset_sunda.jsonl",
+      "absolute_path": "C:\\Users\\user\\Desktop\\umkm-research\\result\\post_training\\sft_sunda\\sft_dataset_sunda.jsonl",
+      "extension": ".jsonl",
+      "size_bytes": 210340,
+      "category": "legacy_artifact"
+    },
+    {
+      "source_id": "result__post_training__umkm_recursive_corrected_v1_jsonl",
+      "relative_path": "result/post_training/umkm_recursive_corrected_v1.jsonl",
+      "absolute_path": "C:\\Users\\user\\Desktop\\umkm-research\\result\\post_training\\umkm_recursive_corrected_v1.jsonl",
+      "extension": ".jsonl",
+      "size_bytes": 7315387,
+      "category": "legacy_artifact"
+    },
+    {
+      "source_id": "result__post_training_optimization_json",
+      "relative_path": "result/post_training_optimization.json",
+      "absolute_path": "C:\\Users\\user\\Desktop\\umkm-research\\result\\post_training_optimization.json",
+      "extension": ".json",
+      "size_bytes": 236,
+      "category": "legacy_artifact"
+    },
+    {
+      "source_id": "result__research_mid_training_id_jsonl",
+      "relative_path": "result/research_mid_training_id.jsonl",
+      "absolute_path": "C:\\Users\\user\\Desktop\\umkm-research\\result\\research_mid_training_id.jsonl",
+      "extension": ".jsonl",
+      "size_bytes": 45035,
+      "category": "legacy_artifact"
+    },
+    {
+      "source_id": "result__scaled_multilingual_fine_tuning_csv",
+      "relative_path": "result/scaled_multilingual_fine_tuning.csv",
+      "absolute_path": "C:\\Users\\user\\Desktop\\umkm-research\\result\\scaled_multilingual_fine_tuning.csv",
+      "extension": ".csv",
+      "size_bytes": 89971,
+      "category": "legacy_artifact"
+    },
+    {
+      "source_id": "result__scaled_multilingual_fine_tuning_jsonl",
+      "relative_path": "result/scaled_multilingual_fine_tuning.jsonl",
+      "absolute_path": "C:\\Users\\user\\Desktop\\umkm-research\\result\\scaled_multilingual_fine_tuning.jsonl",
+      "extension": ".jsonl",
+      "size_bytes": 122880,
+      "category": "legacy_artifact"
+    },
+    {
+      "source_id": "result__umkm_post_training_dataset_jsonl",
+      "relative_path": "result/umkm_post_training_dataset.jsonl",
+      "absolute_path": "C:\\Users\\user\\Desktop\\umkm-research\\result\\umkm_post_training_dataset.jsonl",
+      "extension": ".jsonl",
+      "size_bytes": 59236,
+      "category": "legacy_artifact"
+    },
+    {
+      "source_id": "result__umkm_preference_pairs_jsonl",
+      "relative_path": "result/umkm_preference_pairs.jsonl",
+      "absolute_path": "C:\\Users\\user\\Desktop\\umkm-research\\result\\umkm_preference_pairs.jsonl",
+      "extension": ".jsonl",
+      "size_bytes": 4712,
+      "category": "legacy_artifact"
+    },
+    {
+      "source_id": "result__umkm_recursive_augmented_v1_jsonl",
+      "relative_path": "result/umkm_recursive_augmented_v1.jsonl",
+      "absolute_path": "C:\\Users\\user\\Desktop\\umkm-research\\result\\umkm_recursive_augmented_v1.jsonl",
+      "extension": ".jsonl",
+      "size_bytes": 59236,
+      "category": "legacy_artifact"
+    },
+    {
+      "source_id": "result__umkm_recursive_improvement_jsonl",
+      "relative_path": "result/umkm_recursive_improvement.jsonl",
+      "absolute_path": "C:\\Users\\user\\Desktop\\umkm-research\\result\\umkm_recursive_improvement.jsonl",
+      "extension": ".jsonl",
+      "size_bytes": 11700,
+      "category": "legacy_artifact"
+    },
+    {
+      "source_id": "synthetic_umkm_data_xlsx",
+      "relative_path": "synthetic_umkm_data.xlsx",
+      "absolute_path": "C:\\Users\\user\\Desktop\\umkm-research\\synthetic_umkm_data.xlsx",
+      "extension": ".xlsx",
+      "size_bytes": 13084033,
+      "category": "supporting_tabular"
+    },
+    {
+      "source_id": "umkm_success_prediction_with_success_xlsx",
+      "relative_path": "umkm_success_prediction_with_success.xlsx",
+      "absolute_path": "C:\\Users\\user\\Desktop\\umkm-research\\umkm_success_prediction_with_success.xlsx",
+      "extension": ".xlsx",
+      "size_bytes": 16275,
+      "category": "supporting_tabular"
+    }
+  ],
+  "datasets": {
+    "primary_umkm": {
+      "source_id": "primary_umkm",
+      "file_path": "C:\\Users\\user\\Desktop\\umkm-research\\hasil_result\\cleaned_umkm_dataset.csv",
+      "file_format": "csv",
+      "actual_row_count": 13564,
+      "column_count": 14,
+      "schema": {
+        "id_umkm": "string",
+        "nama_usaha": "string",
+        "jenis_usaha": "string",
+        "tenaga_kerja_perempuan": "string",
+        "tenaga_kerja_laki_laki": "string",
+        "aset": "string",
+        "omset": "string",
+        "marketplace": "string",
+        "kapasitas_produksi": "string",
+        "status_legalitas": "string",
+        "tahun_berdiri": "string",
+        "laba": "string",
+        "biaya_karyawan": "string",
+        "jumlah_pelanggan": "string"
+      },
+      "dataset_version": "v2.0-audited",
+      "provenance": {
+        "source_id": "primary_umkm",
+        "provenance_tier": "raw_tabular",
+        "source_path": "C:\\Users\\user\\Desktop\\umkm-research\\hasil_result\\cleaned_umkm_dataset.csv",
+        "human_validated": false,
+        "notes": "Read-only primary UMKM dataset"
+      },
+      "content_sha256": "71d1dac57a4b130fcbeecaf3e423dd9ee9fa15d0da7f6aff8fb80677272f451f",
+      "processed_at_utc": "2026-11-28T01:50:40.044198+00:00"
+    },
+    "pondok_gede_sales": {
+      "source_id": "pondok_gede_sales",
+      "file_path": "C:\\Users\\user\\Desktop\\umkm-research\\dataset_penjualan_umkm_pondok_gede_2024_2025.xlsx",
+      "file_format": "xlsx",
+      "actual_row_count": 7233,
+      "column_count": 11,
+      "schema": {
+        "Invoice_ID": "object",
+        "Tanggal": "object",
+        "Nama_Produk": "object",
+        "Kategori": "object",
+        "Jumlah_Terjual": "int64",
+        "Harga_Satuan": "int64",
+        "Total_Penjualan": "int64",
+        "Metode_Pembayaran": "object",
+        "Channel_Penjualan": "object",
+        "Nama_Pelanggan": "object",
+        "Wilayah": "object"
+      },
+      "dataset_version": "v1.0-supporting",
+      "provenance": {
+        "source_id": "pondok_gede_sales",
+        "provenance_tier": "raw_tabular",
+        "source_path": "C:\\Users\\user\\Desktop\\umkm-research\\dataset_penjualan_umkm_pondok_gede_2024_2025.xlsx",
+        "human_validated": false,
+        "notes": "Supporting UMKM Excel source"
+      },
+      "content_sha256": "6e1f1c8f6acc9f4b1a01e5d4860b19592704007c7d301dbf3a8dfc39cb53c2a8",
+      "processed_at_utc": "2026-11-28T01:50:46.845835+00:00"
+    },
+    "promosi_sales": {
+      "source_id": "promosi_sales",
+      "file_path": "C:\\Users\\user\\Desktop\\umkm-research\\dataset_penjualan_promosi_umkm.xlsx",
+      "file_format": "xlsx",
+      "actual_row_count": 2029,
+      "column_count": 28,
+      "schema": {
+        "transaction_id": "object",
+        "transaction_date": "datetime64[ns]",
+        "year": "int64",
+        "month": "int64",
+        "month_name": "object",
+        "day_name": "object",
+        "source_system": "object",
+        "source_type": "object",
+        "channel_id": "object",
+        "sales_channel": "object",
+        "customer_id": "object",
+        "customer_segment": "object",
+        "product_id": "object",
+        "product_name": "object",
+        "product_category": "object",
+        "location_id": "object",
+        "city": "object",
+        "province": "object",
+        "quantity": "int64",
+        "unit_price": "int64",
+        "gross_sales": "int64",
+        "promo_name": "object",
+        "voucher_code": "object",
+        "discount_rate": "float64",
+        "discount_amount": "int64",
+        "net_sales": "int64",
+        "payment_method": "object",
+        "order_status": "object"
+      },
+      "dataset_version": "v1.0-supporting",
+      "provenance": {
+        "source_id": "promosi_sales",
+        "provenance_tier": "raw_tabular",
+        "source_path": "C:\\Users\\user\\Desktop\\umkm-research\\dataset_penjualan_promosi_umkm.xlsx",
+        "human_validated": false,
+        "notes": "Supporting UMKM Excel source"
+      },
+      "content_sha256": "9143afeff0d78267196bd249f033716f64041ed537a1462829f9eedb6411d51c",
+      "processed_at_utc": "2026-11-28T01:50:46.847609+00:00"
+    },
+    "success_survey": {
+      "source_id": "success_survey",
+      "file_path": "C:\\Users\\user\\Desktop\\umkm-research\\umkm_success_prediction_with_success.xlsx",
+      "file_format": "xlsx",
+      "actual_row_count": 250,
+      "column_count": 13,
+      "schema": {
+        "Age": "int64",
+        "Education": "int64",
+        "Initial_Capital": "int64",
+        "Financial_Record_Keeping": "int64",
+        "Internet_Usage": "int64",
+        "Business_Plan": "int64",
+        "Marketing_Effort": "int64",
+        "Partnership": "int64",
+        "Parent_Business_Experience": "int64",
+        "Industry_Experience": "int64",
+        "Owner_Gender": "int64",
+        "Professional_Advice": "int64",
+        "Success": "int64"
+      },
+      "dataset_version": "v1.0-supporting",
+      "provenance": {
+        "source_id": "success_survey",
+        "provenance_tier": "raw_tabular",
+        "source_path": "C:\\Users\\user\\Desktop\\umkm-research\\umkm_success_prediction_with_success.xlsx",
+        "human_validated": false,
+        "notes": "Supporting UMKM Excel source"
+      },
+      "content_sha256": "dfa2daa5cfd429454d9c53252b2ce3a89faa68e327a1c5cc85b7bce8daf842c2",
+      "processed_at_utc": "2026-11-28T01:50:46.848488+00:00"
+    }
+  }
+}

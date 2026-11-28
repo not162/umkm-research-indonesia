@@ -1,0 +1,50 @@
+{
+  "indonesia": {
+    "measurement_mode": "offline_char_approx",
+    "sample_count": 500,
+    "max_seq_length_limit": 512,
+    "mean_length": 132.44,
+    "median_length": 134.0,
+    "std_dev": 6.96,
+    "p95_length": 138.0,
+    "max_length": 144,
+    "exceeding_limit_count": 0,
+    "truncation_rate": 0.0
+  },
+  "english": {
+    "measurement_mode": "offline_char_approx",
+    "sample_count": 500,
+    "max_seq_length_limit": 512,
+    "mean_length": 138.71,
+    "median_length": 140.0,
+    "std_dev": 6.08,
+    "p95_length": 144.0,
+    "max_length": 150,
+    "exceeding_limit_count": 0,
+    "truncation_rate": 0.0
+  },
+  "sunda": {
+    "measurement_mode": "offline_char_approx",
+    "sample_count": 500,
+    "max_seq_length_limit": 512,
+    "mean_length": 126.6,
+    "median_length": 128.0,
+    "std_dev": 5.33,
+    "p95_length": 132.0,
+    "max_length": 137,
+    "exceeding_limit_count": 0,
+    "truncation_rate": 0.0
+  },
+  "jawa": {
+    "measurement_mode": "offline_char_approx",
+    "sample_count": 500,
+    "max_seq_length_limit": 512,
+    "mean_length": 124.17,
+    "median_length": 126.0,
+    "std_dev": 6.24,
+    "p95_length": 130.0,
+    "max_length": 135,
+    "exceeding_limit_count": 0,
+    "truncation_rate": 0.0
+  }
+}

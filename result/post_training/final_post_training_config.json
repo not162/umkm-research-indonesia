@@ -1,0 +1,45 @@
+{
+    "metadata": {
+        "project": "UMKM Success Prediction Post-Training",
+        "version": "v1.0.0",
+        "framework": "Unsloth / HuggingFace TRL"
+    },
+    "hyperparameters": {
+        "learning_rate": 0.0002,
+        "per_device_train_batch_size": 4,
+        "gradient_accumulation_steps": 4,
+        "num_train_epochs": 3,
+        "warmup_ratio": 0.03,
+        "lr_scheduler_type": "cosine",
+        "weight_decay": 0.01,
+        "optimizer": "adamw_8bit"
+    },
+    "lora_settings": {
+        "r": 16,
+        "lora_alpha": 32,
+        "target_modules": [
+            "q_proj",
+            "k_proj",
+            "v_proj",
+            "o_proj",
+            "gate_proj",
+            "up_proj",
+            "down_proj"
+        ],
+        "lora_dropout": 0.05,
+        "bias": "none"
+    },
+    "precision": {
+        "load_in_4bit": true,
+        "fp16": false,
+        "bf16": true
+    },
+    "dataset_paths": {
+        "sft_indonesia": "/content/drive/MyDrive/umkm-research/result/post_training/sft_indonesia/sft_dataset_indonesia.jsonl",
+        "sft_english": "/content/drive/MyDrive/umkm-research/result/post_training/sft_english/sft_dataset_english.jsonl",
+        "sft_sunda": "/content/drive/MyDrive/umkm-research/result/post_training/sft_sunda/sft_dataset_sunda.jsonl",
+        "sft_jawa": "/content/drive/MyDrive/umkm-research/result/post_training/sft_jawa/sft_dataset_jawa.jsonl",
+        "dpo": "/content/drive/MyDrive/umkm-research/result/post_training/dpo_preference_pairs.jsonl",
+        "recursive_corrected": "/content/drive/MyDrive/umkm-research/result/post_training/umkm_recursive_corrected_v1.jsonl"
+    }
+}

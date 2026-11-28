@@ -1,0 +1,14 @@
+{
+    "step": "STEP_4_BASELINE",
+    "average_score": 0.6717761192811749,
+    "timestamp": "2026-09-17 05:51:33.405971",
+    "model_config": {
+        "vocab_size": 5000,
+        "d_model": 128,
+        "n_layers": 4,
+        "n_heads": 8,
+        "n_kv_heads": 2,
+        "max_seq_len": 512,
+        "dropout": 0.1
+    }
+}

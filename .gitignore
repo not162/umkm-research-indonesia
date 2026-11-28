@@ -1,0 +1,40 @@
+# Secrets & Environment
+.env
+.env.*
+!.env.example
+*.key
+*credentials*.json
+*service_account*.json
+
+# Python & Tooling Caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+dist/
+build/
+.cache/
+*/.cache/
+
+# Large Datasets, Raw Exports & Model Checkpoints (Keep out of Git)
+*.xlsx
+*.xls
+hasil_result/cleaned_umkm_dataset.csv
+result/post_training/umkm_recursive_corrected_v1.jsonl
+umkm-post-training/backups/
+umkm-post-training/result/post_training/checkpoints/
+umkm-post-training/result/post_training/datasets/*.jsonl
+umkm-post-training/result/post_training/datasets/*/*.jsonl
+umkm-post-training/result/post_training/preference/*.jsonl
+umkm-post-training/result/post_training/recursive_learning/*.jsonl
+umkm-post-training/result/post_training/training/
+umkm-post-training/result/post_training/benchmarks/*/*.jsonl
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt

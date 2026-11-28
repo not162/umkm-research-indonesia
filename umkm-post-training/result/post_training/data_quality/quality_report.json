@@ -1,0 +1,135 @@
+{
+  "row_count": 13564,
+  "column_count": 14,
+  "placeholder_normalized_counts": {
+    "id_umkm": 29,
+    "nama_usaha": 0,
+    "jenis_usaha": 34,
+    "tenaga_kerja_perempuan": 0,
+    "tenaga_kerja_laki_laki": 0,
+    "aset": 0,
+    "omset": 0,
+    "marketplace": 36,
+    "kapasitas_produksi": 42,
+    "status_legalitas": 36,
+    "tahun_berdiri": 33,
+    "laba": 45,
+    "biaya_karyawan": 39,
+    "jumlah_pelanggan": 41
+  },
+  "missingness": {
+    "id_umkm": {
+      "missing_count": 126,
+      "missing_pct": 0.9289
+    },
+    "nama_usaha": {
+      "missing_count": 0,
+      "missing_pct": 0.0
+    },
+    "jenis_usaha": {
+      "missing_count": 131,
+      "missing_pct": 0.9658
+    },
+    "tenaga_kerja_perempuan": {
+      "missing_count": 0,
+      "missing_pct": 0.0
+    },
+    "tenaga_kerja_laki_laki": {
+      "missing_count": 0,
+      "missing_pct": 0.0
+    },
+    "aset": {
+      "missing_count": 0,
+      "missing_pct": 0.0
+    },
+    "omset": {
+      "missing_count": 0,
+      "missing_pct": 0.0
+    },
+    "marketplace": {
+      "missing_count": 153,
+      "missing_pct": 1.128
+    },
+    "kapasitas_produksi": {
+      "missing_count": 164,
+      "missing_pct": 1.2091
+    },
+    "status_legalitas": {
+      "missing_count": 130,
+      "missing_pct": 0.9584
+    },
+    "tahun_berdiri": {
+      "missing_count": 128,
+      "missing_pct": 0.9437
+    },
+    "laba": {
+      "missing_count": 157,
+      "missing_pct": 1.1575
+    },
+    "biaya_karyawan": {
+      "missing_count": 134,
+      "missing_pct": 0.9879
+    },
+    "jumlah_pelanggan": {
+      "missing_count": 152,
+      "missing_pct": 1.1206
+    }
+  },
+  "duplicates": {
+    "exact_row_duplicates": 0,
+    "entity_col": "id_umkm",
+    "missing_entity_ids": 126,
+    "duplicate_non_null_entity_ids": 0,
+    "unique_non_null_entities": 13438
+  },
+  "accounting_anomalies": {
+    "total_rows": 13564,
+    "valid_omset_laba_rows": 13407,
+    "anomaly_counts": {
+      "negative_laba": 1192,
+      "zero_or_negative_omset": 141,
+      "zero_or_negative_omset_with_positive_laba": 129,
+      "laba_exceeds_omset": 129,
+      "biaya_karyawan_exceeds_omset_with_positive_laba": 12025,
+      "high_revenue_extreme_loss": 0
+    },
+    "anomaly_rates": {
+      "negative_laba": 0.0879,
+      "zero_or_negative_omset": 0.0104,
+      "zero_or_negative_omset_with_positive_laba": 0.0095,
+      "laba_exceeds_omset": 0.0095,
+      "biaya_karyawan_exceeds_omset_with_positive_laba": 0.8865,
+      "high_revenue_extreme_loss": 0.0
+    },
+    "rows_with_accounting_impossibility": 12025
+  },
+  "source_path": "C:\\Users\\user\\Desktop\\umkm-research\\hasil_result\\cleaned_umkm_dataset.csv",
+  "schema_validation": {
+    "passed": true,
+    "row_count": 13564,
+    "column_count": 14,
+    "missing_columns": [],
+    "extra_columns": [],
+    "dtypes": {
+      "id_umkm": "string",
+      "nama_usaha": "string",
+      "jenis_usaha": "string",
+      "tenaga_kerja_perempuan": "string",
+      "tenaga_kerja_laki_laki": "string",
+      "aset": "string",
+      "omset": "string",
+      "marketplace": "string",
+      "kapasitas_produksi": "string",
+      "status_legalitas": "string",
+      "tahun_berdiri": "string",
+      "laba": "string",
+      "biaya_karyawan": "string",
+      "jumlah_pelanggan": "string"
+    }
+  },
+  "source_immutability": {
+    "verified": true,
+    "checked_count": 11,
+    "mismatches": []
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "audit_type": "tabular_data_integrity_only",
+  "test_rows": 1345,
+  "accounting_clean_rate": 0.1242,
+  "anomalies": {
+    "total_rows": 1345,
+    "valid_omset_laba_rows": 1331,
+    "anomaly_counts": {
+      "negative_laba": 132,
+      "zero_or_negative_omset": 15,
+      "zero_or_negative_omset_with_positive_laba": 15,
+      "laba_exceeds_omset": 15,
+      "biaya_karyawan_exceeds_omset_with_positive_laba": 1178,
+      "high_revenue_extreme_loss": 0
+    },
+    "anomaly_rates": {
+      "negative_laba": 0.0981,
+      "zero_or_negative_omset": 0.0112,
+      "zero_or_negative_omset_with_positive_laba": 0.0112,
+      "laba_exceeds_omset": 0.0112,
+      "biaya_karyawan_exceeds_omset_with_positive_laba": 0.8758,
+      "high_revenue_extreme_loss": 0.0
+    },
+    "rows_with_accounting_impossibility": 1178
+  }
+}

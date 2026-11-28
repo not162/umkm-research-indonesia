@@ -1,0 +1,40 @@
+# Environment & Secrets (NEVER commit credentials)
+.env
+.env.*
+!.env.example
+*.json.key
+*credentials*.json
+*service_account*.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+dist/
+build/
+
+# Large Datasets, Model Weights & Checkpoints (keep out of Git)
+*.xlsx
+*.xls
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+hf_cache/
+model_cache/
+result/post_training/checkpoints/
+result/post_training/datasets/*/*.jsonl
+result/post_training/preference/*.jsonl
+result/post_training/recursive_learning/*.jsonl
+result/post_training/training/
+result/post_training/logs/
+result/post_training/benchmarks/*/*.jsonl
+
+# Keep directory markers
+!.gitkeep

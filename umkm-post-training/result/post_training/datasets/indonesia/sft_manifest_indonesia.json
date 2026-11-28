@@ -1,0 +1,14 @@
+{
+  "language": "indonesia",
+  "file_path": "C:\\Users\\user\\Desktop\\umkm-research\\umkm-post-training\\result\\post_training\\datasets\\indonesia\\sft_dataset_indonesia.jsonl",
+  "record_count": 500,
+  "category_distribution": {
+    "anomaly": 445,
+    "loss": 44,
+    "success": 11
+  },
+  "human_validated": false,
+  "provenance_tier": "programmatic_rule_based",
+  "content_sha256": "827e9d57c3831196287d102487564c55a2ccba8d28b48db3b3b3642fcbe10df0",
+  "created_at_utc": "2026-11-28T01:51:12.396967+00:00"
+}

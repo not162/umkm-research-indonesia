@@ -1,0 +1,6 @@
+{
+  "status": "NOT RUN",
+  "baseline_present": false,
+  "post_trained_present": false,
+  "note": "Anti-regression comparison requires completed baseline and post-trained model evaluations."
+}

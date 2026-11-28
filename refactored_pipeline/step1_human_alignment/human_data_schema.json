@@ -1,0 +1,41 @@
+[
+    {
+        "metadata": {
+            "id": "ALGN-001",
+            "source": "UMKM_Dataset_Pondok_Gede",
+            "language": "id",
+            "domain": "Business Analysis"
+        },
+        "instruction": "Analisis omset bulanan UD. Alif Pamungkas berdasarkan data aset yang ada.",
+        "context": "Aset: 5,497,149 IDR, Omset: 3,347,794 IDR",
+        "responses": [
+            {
+                "response_id": "R1",
+                "text": "Berdasarkan data, omset Anda adalah sekitar 60% dari total aset.",
+                "model_version": "v1.0-base"
+            },
+            {
+                "response_id": "R2",
+                "text": "Rasio omset terhadap aset adalah 0.608. Ini menunjukkan efisiensi penggunaan modal.",
+                "model_version": "v1.2-aligned"
+            }
+        ],
+        "human_feedback": {
+            "preference_ranking": [
+                "R2",
+                "R1"
+            ],
+            "quality_label": "high",
+            "critique": "R2 lebih teknis dan akurat secara matematis.",
+            "correction": null,
+            "safety_label": "safe",
+            "harmlessness_score": 1.0
+        },
+        "annotator_agreement": {
+            "primary_annotator": "H01",
+            "reviewer": "H09",
+            "consensus": true,
+            "kappa_contribution": 0.85
+        }
+    }
+]

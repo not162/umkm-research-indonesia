@@ -1,0 +1,10 @@
+{
+    "domain_umkm": {
+        "gain": 0.1035,
+        "priority": "High"
+    },
+    "safety": {
+        "gain": 0.3182,
+        "priority": "High"
+    }
+}

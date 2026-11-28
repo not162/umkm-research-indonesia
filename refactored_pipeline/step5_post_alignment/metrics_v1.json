@@ -1,0 +1,10 @@
+{
+    "version": 1,
+    "average_score": 0.7383,
+    "metrics": {
+        "reasoning": 0.7014,
+        "domain_umkm": 0.7753,
+        "safety": 0.99
+    },
+    "timestamp": "2026-09-17 05:53:16.253386"
+}

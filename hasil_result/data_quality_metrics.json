@@ -1,0 +1,8 @@
+{
+    "Completeness_C": 1.0,
+    "Deduplication_D": 1.0,
+    "Structure_L": 1.0,
+    "Safety_S": 0.9974933647891477,
+    "PII_Cleanliness_P": 1.0,
+    "Overall_Quality_Score_Q": 0.9996240047183721
+}

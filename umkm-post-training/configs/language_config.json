@@ -1,0 +1,47 @@
+{
+  "version": "2.0.0",
+  "supported_languages": ["indonesia", "english", "sunda", "jawa"],
+  "provenance_labels": [
+    "human_generated",
+    "human_reviewed_synthetic",
+    "model_generated"
+  ],
+  "languages": {
+    "indonesia": {
+      "code": "id",
+      "subdir": "datasets/indonesia",
+      "instruction": "Analisis performa keuangan UMKM berikut dan tentukan status usahanya secara akurat beserta margin laba.",
+      "status_success": "sukses",
+      "status_needs_improvement": "perlu perbaikan",
+      "status_anomaly": "perlu audit pembukuan",
+      "human_validation_required": true
+    },
+    "english": {
+      "code": "en",
+      "subdir": "datasets/english",
+      "instruction": "Analyze the financial performance of this MSME accurately, compute the profit margin, and determine its business status.",
+      "status_success": "successful",
+      "status_needs_improvement": "needs improvement",
+      "status_anomaly": "requires accounting audit",
+      "human_validation_required": true
+    },
+    "sunda": {
+      "code": "su",
+      "subdir": "datasets/sunda",
+      "instruction": "Analisis kinerja kauangan UMKM ieu sacara akurat, itung margin bathi, sarta tangtukeun status usahana.",
+      "status_success": "sukses",
+      "status_needs_improvement": "peryogi dilereskeun",
+      "status_anomaly": "peryogi pamariksaan pembukuan",
+      "human_validation_required": true
+    },
+    "jawa": {
+      "code": "jv",
+      "subdir": "datasets/jawa",
+      "instruction": "Analisis kinerja keuangan UMKM iki kanthi akurat, etung margin bathi, lan temtokake status usahane.",
+      "status_success": "sukses",
+      "status_needs_improvement": "butuh didandani",
+      "status_anomaly": "butuh pamriksan pembukuan",
+      "human_validation_required": true
+    }
+  }
+}

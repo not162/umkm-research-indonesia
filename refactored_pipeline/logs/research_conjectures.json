@@ -1,0 +1,14 @@
+[
+    {
+        "id": "H1",
+        "hypothesis": "Recursive alignment iterations will improve UMKM domain-specific accuracy by at least 15%.",
+        "metric": "F1-Score / Accuracy",
+        "baseline_requirement": "Step 4 Baseline"
+    },
+    {
+        "id": "H2",
+        "hypothesis": "General reasoning capabilities will not degrade by more than 5% (Performance Preservation).",
+        "metric": "Benchmark Stability Index",
+        "threshold": 0.05
+    }
+]

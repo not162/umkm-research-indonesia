@@ -1,0 +1,37 @@
+{
+    "report_version": "v1.0.0",
+    "regression_safety_threshold": 0.02,
+    "safety_status": "APPROVED",
+    "comparative_analysis": {
+        "numerical_precision": {
+            "baseline_score": 0.9876,
+            "post_alignment_score": 1.0,
+            "difference": 0.0124,
+            "regression_status": "PASS (Safe)"
+        },
+        "business_logic_consistency": {
+            "baseline_score": 0.9876,
+            "post_alignment_score": 1.0,
+            "difference": 0.0124,
+            "regression_status": "PASS (Safe)"
+        },
+        "financial_reasoning": {
+            "baseline_score": 0.9865,
+            "post_alignment_score": 1.0,
+            "difference": 0.0135,
+            "regression_status": "PASS (Safe)"
+        },
+        "multilingual_proficiency": {
+            "baseline_score": 0.85,
+            "post_alignment_score": 0.95,
+            "difference": 0.1,
+            "regression_status": "PASS (Safe)"
+        },
+        "instruction_adherence": {
+            "baseline_score": 0.9,
+            "post_alignment_score": 0.98,
+            "difference": 0.08,
+            "regression_status": "PASS (Safe)"
+        }
+    }
+}

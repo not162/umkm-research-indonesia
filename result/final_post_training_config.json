@@ -1,0 +1,14 @@
+{
+    "objective": "UMKM Reasoning & Success Prediction",
+    "dataset_size": 100,
+    "hard_preference_pairs": 10,
+    "recursive_failure_samples": 20,
+    "target_accuracy": 0.8,
+    "optimal_steps": 1000,
+    "learning_rate_schedule": "cosine",
+    "system_prompt": "Anda adalah asisten riset UMKM Indonesia yang ahli. Anda harus menganalisis data keuangan secara akurat, menggunakan bahasa Indonesia yang baku, dan selalu menyertakan margin laba dalam analisis Anda.",
+    "base_model": "qwen/qwen3.8-27b",
+    "model_type": "11B",
+    "inference_provider": "Groq",
+    "active_model_id": "qwen-32b-preview"
+}

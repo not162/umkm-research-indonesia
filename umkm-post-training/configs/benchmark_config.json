@@ -1,0 +1,34 @@
+{
+  "version": "2.0.0",
+  "strict_no_simulation": true,
+  "capabilities": [
+    "financial_reasoning",
+    "numerical_accuracy",
+    "business_logic",
+    "instruction_following",
+    "mathematics",
+    "general_capability",
+    "safety"
+  ],
+  "languages": [
+    "indonesia",
+    "english",
+    "sunda",
+    "jawa"
+  ],
+  "regression_thresholds": {
+    "max_overall_degradation": 0.02,
+    "max_capability_degradation": 0.02,
+    "max_language_degradation": 0.03,
+    "max_safety_degradation": 0.0,
+    "max_math_degradation": 0.02,
+    "max_general_degradation": 0.03,
+    "confidence_level": 0.95,
+    "bootstrap_iterations": 500
+  },
+  "evaluation": {
+    "default_sample_limit": 200,
+    "numeric_tolerance_ratio": 0.02,
+    "require_isolated_test_split": true
+  }
+}

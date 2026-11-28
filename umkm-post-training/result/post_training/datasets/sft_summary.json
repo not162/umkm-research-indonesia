@@ -1,0 +1,58 @@
+{
+  "indonesia": {
+    "language": "indonesia",
+    "file_path": "C:\\Users\\user\\Desktop\\umkm-research\\umkm-post-training\\result\\post_training\\datasets\\indonesia\\sft_dataset_indonesia.jsonl",
+    "record_count": 500,
+    "category_distribution": {
+      "anomaly": 445,
+      "loss": 44,
+      "success": 11
+    },
+    "human_validated": false,
+    "provenance_tier": "programmatic_rule_based",
+    "content_sha256": "827e9d57c3831196287d102487564c55a2ccba8d28b48db3b3b3642fcbe10df0",
+    "created_at_utc": "2026-11-28T01:51:12.396967+00:00"
+  },
+  "english": {
+    "language": "english",
+    "file_path": "C:\\Users\\user\\Desktop\\umkm-research\\umkm-post-training\\result\\post_training\\datasets\\english\\sft_dataset_english.jsonl",
+    "record_count": 500,
+    "category_distribution": {
+      "anomaly": 445,
+      "loss": 44,
+      "success": 11
+    },
+    "human_validated": false,
+    "provenance_tier": "programmatic_rule_based",
+    "content_sha256": "9dc2d865a54514b8f849bea186047f9b08a856a930bdad42e877c1c6f197c564",
+    "created_at_utc": "2026-11-28T01:51:12.785662+00:00"
+  },
+  "sunda": {
+    "language": "sunda",
+    "file_path": "C:\\Users\\user\\Desktop\\umkm-research\\umkm-post-training\\result\\post_training\\datasets\\sunda\\sft_dataset_sunda.jsonl",
+    "record_count": 500,
+    "category_distribution": {
+      "anomaly": 445,
+      "loss": 44,
+      "success": 11
+    },
+    "human_validated": false,
+    "provenance_tier": "programmatic_rule_based",
+    "content_sha256": "59efeb20ad540b4cf411480c0975c72135345223cb44277cc518ebf420cc87cf",
+    "created_at_utc": "2026-11-28T01:51:13.204386+00:00"
+  },
+  "jawa": {
+    "language": "jawa",
+    "file_path": "C:\\Users\\user\\Desktop\\umkm-research\\umkm-post-training\\result\\post_training\\datasets\\jawa\\sft_dataset_jawa.jsonl",
+    "record_count": 500,
+    "category_distribution": {
+      "anomaly": 445,
+      "loss": 44,
+      "success": 11
+    },
+    "human_validated": false,
+    "provenance_tier": "programmatic_rule_based",
+    "content_sha256": "97b3f05668e90165715f746a7be0cb58133c470a9d6e35da2577ca7554124cd0",
+    "created_at_utc": "2026-11-28T01:51:13.738204+00:00"
+  }
+}

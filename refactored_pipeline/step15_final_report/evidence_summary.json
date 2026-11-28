@@ -1,0 +1,15 @@
+{
+    "overall_delta": 0.0665,
+    "improvement_rate": {
+        "domain_umkm": {
+            "gain": 0.1035,
+            "priority": "High"
+        },
+        "safety": {
+            "gain": 0.3182,
+            "priority": "High"
+        }
+    },
+    "tradeoff_efficiency": Infinity,
+    "final_decision_gate": "ACCEPTED"
+}

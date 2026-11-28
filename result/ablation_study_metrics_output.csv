@@ -1,0 +1,4 @@
+method,accuracy_score,compute_efficiency,data_efficiency_index
+Human-only,0.72,High,1.2
+Synthetic-only,0.68,Medium,0.9
+Mixed-Data,0.85,Optimal,1.5

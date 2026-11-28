@@ -1,0 +1,26 @@
+{
+  "created_at_utc": "2026-11-28T01:52:15.710283+00:00",
+  "validation": {
+    "valid": true,
+    "total_pairs": 301,
+    "human_validated_pairs": 1,
+    "non_human_pairs": 300
+  },
+  "files": {
+    "human_preferences": {
+      "path": "C:\\Users\\user\\Desktop\\umkm-research\\umkm-post-training\\result\\post_training\\preference\\human_preferences.jsonl",
+      "count": 1,
+      "sha256": "011591e6063bd46a23cf4cadd0cb039d9bc14ece0431da977100747265676601"
+    },
+    "synthetic_preferences": {
+      "path": "C:\\Users\\user\\Desktop\\umkm-research\\umkm-post-training\\result\\post_training\\preference\\synthetic_preferences.jsonl",
+      "count": 300,
+      "sha256": "80717dc4f552912eaf8f52c06612c50cf7987b0f48009efb3709a9ed0ca5d359"
+    },
+    "dpo_combined": {
+      "path": "C:\\Users\\user\\Desktop\\umkm-research\\umkm-post-training\\result\\post_training\\preference\\dpo_preference_pairs.jsonl",
+      "count": 301,
+      "sha256": "9632993c026aee9fbc20db4d614947ace504ef9d7e4fff2b334c6d823fb31c89"
+    }
+  }
+}

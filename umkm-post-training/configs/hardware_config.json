@@ -1,0 +1,29 @@
+{
+  "target_environment": "Google Colab NVIDIA T4",
+  "nominal_vram_gb": 16.0,
+  "min_usable_vram_gb": 14.0,
+  "min_system_ram_gb": 7.0,
+  "t4_compute_capability": 7.5,
+  "min_sm_for_native_bf16": 8.0,
+  "enforce_fp16_when_sm_below_bf16": true,
+  "max_4bit_params_billions_single_t4": 3.5,
+  "estimated_memory_budget": {
+    "max_seq_length_safe_default": 512,
+    "max_seq_length_fallback": 256,
+    "overhead_buffer_gb": 3.5,
+    "bytes_per_4bit_param_with_quant": 0.65
+  },
+  "model_parameter_registry_billions": {
+    "Qwen/Qwen2.5-0.5B-Instruct": 0.5,
+    "Qwen/Qwen2.5-1.5B-Instruct": 1.5,
+    "Qwen/Qwen2.5-3B-Instruct": 3.0,
+    "Qwen/Qwen2.5-7B-Instruct": 7.0,
+    "Qwen/Qwen3.8-27B": 27.0,
+    "qwen-32b-preview": 32.0
+  },
+  "policies": {
+    "allow_silent_model_downgrade": false,
+    "allow_silent_full_finetuning_fallback": false,
+    "allow_cpu_qlora_training": false
+  }
+}

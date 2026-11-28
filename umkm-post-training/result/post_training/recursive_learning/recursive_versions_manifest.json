@@ -1,0 +1,53 @@
+{
+  "latest_version": "v1",
+  "versions": [
+    {
+      "version_tag": "v1",
+      "parent_version": null,
+      "file_path": "C:\\Users\\user\\Desktop\\umkm-research\\umkm-post-training\\result\\post_training\\recursive_learning\\umkm_recursive_corrected_v1.jsonl",
+      "record_count": 10474,
+      "review_status_counts": {
+        "pending_human_review": 10474
+      },
+      "taxonomy_summary": {
+        "total_records_scanned": 10750,
+        "total_flagged_records": 10474,
+        "flagged_rate": 0.9743,
+        "taxonomy": {
+          "labor_cost_exceeds_revenue_positive_profit": {
+            "primary_count": 9420,
+            "total_occurrences": 9520,
+            "root_cause": "Synthetic tabular scaling discrepancy or missing cost-allocation context."
+          },
+          "negative_laba_misclassification_risk": {
+            "primary_count": 954,
+            "total_occurrences": 954,
+            "root_cause": "Binary or heuristic misclassification treating active revenue as business success despite net loss."
+          },
+          "profit_exceeds_revenue_anomaly": {
+            "primary_count": 0,
+            "total_occurrences": 100,
+            "root_cause": "Accounting identity violation where net profit exceeds gross revenue."
+          },
+          "zero_revenue_positive_profit_anomaly": {
+            "primary_count": 100,
+            "total_occurrences": 100,
+            "root_cause": "Upstream zero-imputation on missing omset or missing non-operating revenue disclosure."
+          }
+        },
+        "top_sectors": {
+          "Perdagangan": 2644,
+          "Jasa": 2634,
+          "Kesehatan": 2515,
+          "Pendidikan": 2498,
+          "Umum": 110,
+          "Perusahaan": 31,
+          "Makanan & Minuman": 22,
+          "Fashion": 20
+        }
+      },
+      "content_sha256": "d4df56a7a36cd575ac9602f2b032be3d6147f3953a5fbee5b9c740c6527db2b3",
+      "created_at_utc": "2026-11-28T01:52:18.132907+00:00"
+    }
+  ]
+}

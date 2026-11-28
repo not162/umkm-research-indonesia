@@ -1,0 +1,19 @@
+{
+  "seed": 42,
+  "entity_col": "id_umkm",
+  "placeholder_normalized_in_entity_col": 0,
+  "excluded_missing_entity_rows": 126,
+  "total_eligible_rows": 13438,
+  "unique_entities_total": 13438,
+  "train_rows": 10750,
+  "train_entities": 10750,
+  "val_rows": 1343,
+  "val_entities": 1343,
+  "test_rows": 1345,
+  "test_entities": 1345,
+  "leakage_checks": {
+    "train_test_overlap": 0,
+    "train_val_overlap": 0,
+    "val_test_overlap": 0
+  }
+}
